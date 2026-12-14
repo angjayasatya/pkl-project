@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Atrem Project - PKL Satya Angjaya</title>
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
@@ -18,7 +18,7 @@
     <div class="container">
         <div class="navbar-inner">
             <a href="#home" class="navbar-brand">
-                <img src="../assets/images/logo.png" alt="Atrem Project" class="brand-logo">
+                <img src="assets/images/logo.png" alt="Atrem Project" class="brand-logo">
                 <span class="brand-divider"></span>
                 <span class="brand-text">SATYA<span class="brand-dot">.</span></span>
             </a>
@@ -60,11 +60,11 @@
 
     <section id="about" class="section-spacing about-section">
         <div class="container">
-            <img src="../assets/images/about-photo.svg" class="about-media" alt="Logo PKL, Atrem Project">
+            <img src="assets/images/about-photo.svg" class="about-media" alt="Logo PKL, Atrem Project">
 
             <div class="about-content">
                 <h2 class="about-kicker">
-                    <img src="../assets/images/element-1.png" alt="" class="kicker-shape" aria-hidden="true">
+                    <img src="assets/images/element-1.png" alt="" class="kicker-shape" aria-hidden="true">
                     <span>About Perusahaan</span>
                 </h2>
                 <p class="about-title">
@@ -107,7 +107,7 @@
 
             <div class="showcase-grid">
                 <article class="showcase-card">
-                    <img src="../assets/images/barber-photo-3.png" alt="Project 1">
+                    <img src="assets/images/barber-photo-3.png" alt="Project 1">
                     <div class="showcase-overlay">
                         <div>
                             <h3 class="card-title">Booking Barbershop</h3>
@@ -118,7 +118,7 @@
                 </article>
 
                 <article class="showcase-card">
-                    <img src="../assets/images/ac-photo-1.png" alt="Project 2">
+                    <img src="assets/images/ac-photo-1.png" alt="Project 2">
                     <div class="showcase-overlay">
                         <div>
                             <h3 class="card-title">AC Booking</h3>
@@ -129,7 +129,7 @@
                 </article>
 
                 <article class="showcase-card">
-                    <img src="../assets/images/field-photo-1.png" alt="Project 3">
+                    <img src="assets/images/field-photo-1.png" alt="Project 3">
                     <div class="showcase-overlay">
                         <div>
                             <h3 class="card-title">Field Booking</h3>
@@ -140,7 +140,7 @@
                 </article>
 
                 <article class="showcase-card">
-                    <img src="../assets/images/cms-photo-2.png" alt="Project 4">
+                    <img src="assets/images/cms-photo-2.png" alt="Project 4">
                     <div class="showcase-overlay">
                         <div>
                             <h3 class="card-title">CMS</h3>
@@ -225,7 +225,7 @@
                     <div class="stack-top">
                         <span class="stack-role">Markup</span>
                         <span class="stack-icon" aria-hidden="true">
-                            <img src="../assets/images/html5-light.svg" alt="" class="stack-logo">
+                            <img src="assets/images/html5-light.svg" alt="" class="stack-logo">
                     </span>
                     </div>
                     <h3 class="stack-name">HTML</h3>
@@ -236,7 +236,7 @@
                     <div class="stack-top">
                         <span class="stack-role">Styling</span>
                         <span class="stack-icon" aria-hidden="true">
-                            <img src="../assets/images/css3-light.svg" alt="" class="stack-logo">
+                            <img src="assets/images/css3-light.svg" alt="" class="stack-logo">
                     </span>
                     </div>
                     <h3 class="stack-name">CSS</h3>
@@ -247,7 +247,7 @@
                     <div class="stack-top">
                         <span class="stack-role">Interactivity</span>
                         <span class="stack-icon" aria-hidden="true">
-                            <img src="../assets/images/js-light.svg" alt="" class="stack-logo">
+                            <img src="assets/images/js-light.svg" alt="" class="stack-logo">
                     </span>
                     </div>
                     <h3 class="stack-name">JavaScript</h3>
@@ -258,7 +258,7 @@
                     <div class="stack-top">
                         <span class="stack-role">UI Framework</span>
                         <span class="stack-icon" aria-hidden="true">
-                            <img src="../assets/images/bootstrap5-light.svg" alt="" class="stack-logo">
+                            <img src="assets/images/bootstrap5-light.svg" alt="" class="stack-logo">
                     </span>
                     </div>
                     <h3 class="stack-name">Bootstrap 5</h3>
@@ -269,7 +269,7 @@
                     <div class="stack-top">
                         <span class="stack-role">Backend</span>
                         <span class="stack-icon" aria-hidden="true">
-                            <img src="../assets/images/php-light.svg" alt="" class="stack-logo">
+                            <img src="assets/images/php-light.svg" alt="" class="stack-logo">
                     </span>
                     </div>
                     <h3 class="stack-name">PHP</h3>
@@ -280,7 +280,7 @@
                     <div class="stack-top">
                         <span class="stack-role">Web Framework</span>
                         <span class="stack-icon" aria-hidden="true">
-                            <img src="../assets/images/laravel-light.svg" alt="" class="stack-logo">
+                            <img src="assets/images/laravel-light.svg" alt="" class="stack-logo">
                     </span>
                     </div>
                     <h3 class="stack-name">Laravel</h3>
@@ -292,7 +292,7 @@
                         <span class="stack-role">Database</span>
                         <span class="stack-icon" aria-hidden="true">
                         <span class="stack-icon" aria-hidden="true">
-                        <img src="../assets/images/mysql-light.svg" alt="" class="stack-logo">
+                        <img src="assets/images/mysql-light.svg" alt="" class="stack-logo">
                     </span>
                     </span>
                     </div>
